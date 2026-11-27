@@ -1,4 +1,4 @@
 # js
 a code  for javascrpit
 </br>
-Author - Ameen Sanadi
+Author - Ameen  Umarali Sanadi
